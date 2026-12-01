@@ -1,3 +1,7 @@
+# Do not upload data files from Advent of Code
+
+data/
+
 # Logs
 logs
 *.log

@@ -1,0 +1,20 @@
+{
+  "name": "aoc2026",
+  "version": "1.0.0",
+  "description": "Advent of Code 2026",
+  "homepage": "https://github.com/joshi-sh/aoc2026#readme",
+  "bugs": {
+    "url": "https://github.com/joshi-sh/aoc2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joshi-sh/aoc2026.git"
+  },
+  "license": "MIT",
+  "author": "Shubham Joshi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
