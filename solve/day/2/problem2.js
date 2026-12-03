@@ -1,6 +1,3 @@
-import {createReadStream} from 'node:fs';
-import {createInterface} from 'node:readline';
-
 const colorMap = Object.fromEntries('roygbv'.split('').map((c, i) => [c, i]));
 
 const moveDistance = function(state, target){
@@ -46,12 +43,7 @@ const solve = function(moves){
     return distance;
 };
 
-const run = async function(){
-    const rl = createInterface({
-        input: createReadStream('data/day/2/input'),
-        crlfDelay: Infinity,
-    });
-
+const run = async function(rl){
     const input = []
 
     for await (const line of rl){

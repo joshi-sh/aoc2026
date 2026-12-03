@@ -1,12 +1,7 @@
 import {createReadStream} from 'node:fs';
 import {createInterface} from 'node:readline';
 
-const run = async function(){
-    const rl = createInterface({
-        input: createReadStream('data/day/1/input'),
-        crlfDelay: Infinity,
-    });
-
+const run = async function(rl){
     const result = {};
 
     for await (const line of rl){
